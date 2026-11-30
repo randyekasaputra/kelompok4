@@ -53,7 +53,7 @@ export default function Navbar() {
             <span>RuangTugas</span>
           </span>
           <span className="text-xs font-medium text-muted leading-tight">
-            Muhammad Rajikh Nashirul Khaqqi &bull; NIM: 231240001356
+            Kelompok 4
           </span>
         </a>
 
